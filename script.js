@@ -80,7 +80,8 @@ const roleInput = document.querySelector("#role");
 addForm.addEventListener("submit", function (event) {
   event.preventDefault();
   const company = companyInput.value.trim();
-  if (company === "") {
+  const role = roleInput.value.trim();
+  if (company === "" || role === "") {
     return;
   }
 applications.push({ company: company, role: roleInput.value.trim(), daysAgo: 0, status: "applied", replied: false});
