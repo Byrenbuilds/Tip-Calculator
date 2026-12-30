@@ -45,6 +45,6 @@ SET tip amount = bill amount * (tip percentage / 100)
 
 SET total bill = bill amount + tip amount
 
-PRINT  tip amount (formatted to 2 decimal places)
+PRINT  tip amount 
 
-PRINT total bill (formatted to 2 decimal places)
+PRINT total bill 
