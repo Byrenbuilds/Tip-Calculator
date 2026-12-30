@@ -1,6 +1,8 @@
-function calculatetip(amount, tippercentage) 
+function calculateTip(amount, tippercentage) {
  if (amount <= 0 || tippercentage < 0) {
-return "Please enter valid numbers";
+  return "Please enter valid numbers";
 }
-const tipamount = bill amount * (tippercentage / 100)
-const total bill = bill amount + tipamount 
+const tipAmount = amount * (tippercentage / 100);
+const totalBill = amount + tipAmount;
+return[tipAmount, totalBill];
+};
