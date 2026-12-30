@@ -13,7 +13,7 @@ addForm.addEventListener("submit", function(event) {
   const result = calculateTip(amount, tipPercentage);
 
   if (Array.isArray(result)) {
-    resultOutput.textContent = `Tip Amount: $${result[0].toFixed(2)}, Total Bill: $${result[1].toFixed(2)}`;
+    resultOutput.textContent = `Tip Amount: $${result[0]}, Total Bill: $${result[1]}`;
   } else {
     resultOutput.textContent = result;
   }
