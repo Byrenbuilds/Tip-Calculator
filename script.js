@@ -1,4 +1,3 @@
-
 const addForm = document.querySelector("#add-form");
 const billAmountInput = document.querySelector("#Bill");
 const percentageInput = document.querySelector("#tippercentage");
@@ -20,12 +19,15 @@ addForm.addEventListener("submit", function(event) {
 });
 
 function calculateTip(amount, tipPercentage) {
-  if (
-    amount <= 0 ||
-    tipPercentage < 0 ||
-    Number.isNaN(amount) ||
-    Number.isNaN(tipPercentage)
-  ) {
+  const inputs = [amount, tipPercentage];
+
+  for (const value of inputs) {
+    if (Number.isNaN(value) || value < 0) {
+      return "Please enter valid numbers";
+    }
+  }
+
+  if (amount <= 0) {
     return "Please enter valid numbers";
   }
 
