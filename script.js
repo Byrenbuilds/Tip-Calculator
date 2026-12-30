@@ -5,7 +5,10 @@ const resultOutput = document.querySelector("#result");
 
 addForm.addEventListener("submit", function(event) {
   event.preventDefault();
-
+if (percentageInput.value === "" || billAmountInput.value === "") {
+  resultOutput.textContent = "Please enter valid numbers";
+return;
+}
   const amount = Number(billAmountInput.value);
   const tipPercentage = Number(percentageInput.value);
 
