@@ -7,10 +7,10 @@ const tipPercentage = percentageInput.value;
 addForm.addEventListener("submit", calculateTip);
 
 if (Array.isArray(result)) {
-console.log(result);
+resultOutput.textContent = `Tip Amount: $${result[0]}, Total Bill: $${result[1]}`;
 } else {
-console.log(result);
-};
+resultOutput.textContent = result;
+}
 
 billAmountInput.addEventListener("keydown", function (event){
 event.preventDefault();
