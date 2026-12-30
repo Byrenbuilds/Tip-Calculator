@@ -18,7 +18,14 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 ## What it looks like when it works
 
 ```
-[Copy the first few lines of what your page shows, from a run that followed the steps above.]
+Tip Calculator
+Calculate Tip
+Bill Amount 
+
+Percentage 
+
+Calculate
+Result
 ```
 
 ## How I built it
