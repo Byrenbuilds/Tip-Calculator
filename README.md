@@ -10,7 +10,7 @@ It automatically will calculate a tip and how much is owed based off a percentag
 
 You need nothing installed.
 
-1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
+1. Open the [live page](https://byrenbuilds.github.io/Tip-Calculator/).
 2. The Tip Calculator appears, with fields to enter the bill and tip percentage. 
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
