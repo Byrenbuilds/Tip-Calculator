@@ -2,6 +2,7 @@ const addForm = document.querySelector("#add-form");
 const billAmountInput = document.querySelector("#Bill");
 const percentageInput = document.querySelector("#tippercentage");
 const resultOutput = document.querySelector("#result");
+const calculations = [];
 
 addForm.addEventListener("submit", function(event) {
   event.preventDefault();
