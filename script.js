@@ -10,7 +10,7 @@ if (percentageInput.value === "" || billAmountInput.value === "") {
   resultOutput.textContent = "Please enter valid numbers";
 return;
   calculations.push({
-  bill: Number(billAmountInput.value), percentage: Number(percentageInput.value), tip: "tipAmount", total: "totalBill" 
+  bill: Number(billAmountInput.value), percentage: Number(percentageInput.value), tip: result[0], total: result[1]
 });
 }
   const amount = Number(billAmountInput.value);
