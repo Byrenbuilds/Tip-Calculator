@@ -9,6 +9,9 @@ addForm.addEventListener("submit", function(event) {
 if (percentageInput.value === "" || billAmountInput.value === "") {
   resultOutput.textContent = "Please enter valid numbers";
 return;
+  calculations.push({
+  bill: Number(billAmountInput.value), percentage: Number(percentageInput.value), tip: "tipAmount", total: "totalBill" 
+});
 }
   const amount = Number(billAmountInput.value);
   const tipPercentage = Number(percentageInput.value);
