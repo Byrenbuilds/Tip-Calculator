@@ -27,9 +27,9 @@ addForm.addEventListener("submit", function(event) {
     });
 
     list.textContent = "";
-    for (const result of calculations) {
+    for (const calculation of calculations) {
       const calc = document.createElement("li");
-      calc.textContent = `Bill: $${result.bill}, Percentage: ${result.percentage}%, Tip: $${result.tip}, Total: $${result.total}`;
+      calc.textContent = `Bill: $${calculation.bill}, Percentage: ${calculation.percentage}%, Tip: $${calculation.tip}, Total: $${calculation.total}`;
       list.appendChild(calc);
     }
   } else {
